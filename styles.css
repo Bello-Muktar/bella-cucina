@@ -1,0 +1,398 @@
+/* Step 1: General Page Styling */
+
+/* Three main colours:
+   Burgundy: #8B2635
+   Cream:    #FAF7F2
+   Espresso: #2C2422
+*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    line-height: 1.6; 
+    color: #2C2422;
+    background-color: #FAF7F2;
+}
+
+.container{
+    display: flex, menu;
+
+}
+
+.nudged{
+    position:relative; 
+    top: 10px;/* moves 10px up from its normal position*/
+    right: 50px;/* moves 20px right from its normal position*/
+
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+} 
+h2 {
+    margin-top: 0;
+    color: #8B2635;
+    text-align: center;
+    font-size: 30px;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+main > section {
+    margin-bottom: 40px;
+    padding: 28px;
+    background-color: #FFFFFF;
+    border: 1px solid #E7DED5;
+}
+
+.section-intro {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* STEP 2: HEADER AND NAVIGATION */
+
+header {
+    background-color: #8B2635;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 28px 40px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin: 5px 0;
+}
+
+/* nav {
+    padding: 18px 40px;
+} */
+
+nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: right;
+} 
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 700px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+}
+
+nav a:hover {
+    color: #F0C9A8;
+}
+
+/* STEP 3: MENU CATEGORIES AND MENU ITEMS */
+
+.menu-category {
+    margin-bottom: 28px;
+}
+
+.menu-category h3 {
+    background-color: #F2E5DC;
+    color: #8B2635;
+    padding: 10px 20px;
+    border-left: 4px solid #8B2635;
+    margin-bottom: 0;
+    
+}
+
+.menu-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 14px 20px;
+    border-bottom: 1px solid #CCCCCC;
+}
+
+.menu-item-info h4 {
+    margin: 0 0 4px;
+    font-size: 18px;
+}
+
+.menu-item-info p {
+    margin: 0;
+    color: #665D58;
+}
+
+.item-price {
+    color: #8B2635;
+    font-weight: bold;
+    white-space: nowrap;
+    margin: 0;
+    div {background-color: rgba 0.1;}
+}
+
+/* STEP 4: OPENING HOURS TABLE */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #8B2635;
+    color: #FFFFFF;
+    padding: 12px 20px;
+    text-align: left;
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+td {
+    padding: 12px 20px;
+    border-bottom: 1px solid #DDDDDD;
+}
+
+/* Table zebra striping */
+
+tr:nth-child(even) td {
+    background-color: #F9F9F9;
+}
+
+/* STEP 5: RESERVATION FORM */
+
+form {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
+    font-family: 'Lato', sans-serif;
+    font-size: 15px;
+    background-color: #FFFFFF;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* STEP 6: RESERVATION BUTTON */
+
+button {
+    background-color: #8B2635;
+    color: #FFFFFF;
+    padding: 14px 40px;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6F1E2A;
+}
+
+/* STEP 7: FOOTER */
+
+footer {
+    background-color: #2C2422;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer h2 {
+    color: #FFFFFF;
+}
+
+footer p {
+    margin: 6px 0;
+}
+
+/* STEP 8: RESPONSIVE DESIGN FOR MOBILE
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 24px 15px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    } 
+
+    nav {
+        padding: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 15px 22px;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    main > section {
+        padding: 18px;
+    }
+
+    .menu-item {
+        padding: 14px 8px;
+        gap: 10px;
+    }
+
+    .menu-item-info p {
+        font-size: 14px;
+    }
+
+    .item-price {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding-top: 10px 8px;
+        padding-right: 20px;
+        padding-left: 20px;
+        padding-bottom: 10px;
+    }
+
+
+
+.logo{
+    text-align: left;
+    font-size:15px; 
+    color:#f2efed; 
+    letter-spacing: 1px;
+}
+span{
+    text-align: left;
+    line-height: 0.7px;
+    color: #F0C9A8;
+    display:block;
+    text-decoration:none;
+    font-size:12px; 
+   text-transform:uppercase; 
+    letter-spacing:3px
+}
+    .menu-table{
+     width:100%; 
+     max-width:560px;
+     margin:0;
+    border-collapse:collapse;
+    }
+
+.menu-table:tr{
+border-bottom:after;
+background-color:white;
+}
+
+.menu-table:td{
+ padding:14px;
+vertical-align:middle;
+}
+.closed{
+    color: #8B2635;
+    font-weight: 600;
+}
+
+.item-name{
+font-weight: bold;
+font-size:15px;
+color:dark text
+}
+
+
+.item-desc{
+font-size: 13px;
+color:lighter grey;
+}
+
+.item-price{
+color:#8B2635;
+font-weight:bold;
+text-align:right;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.special{ 
+    align-self: flex-end;
+    flex-wrap: nowrap;
+
+}
+
+.nav,
+.menu,
+.navbar,
+header nav{
+    display: flex;
+    justify-content: flex-end;
+    align-items: cnter;
+    gap: 2rem;
+    padding: 1rem 2rem;
+}
+
+nav a,
+.nav a,
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: opacity 0.2s ease;
+}
+
+header{
+    background: #7B1113;
+    position: fixed;
+    top:0;
+    width:100;
+}
+
+nav a {
+    color: white;
+    font-weight:bold;
+    text-decoration: none;
+*/

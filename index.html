@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Bella Cucina - Fine Italian Dining</title>
+</head>
+<body>
+<!-- Header -->
+<header>
+    
+    <div class="logo">Bella Cucina</div>
+        <p><span>Fine Italian Dining</span></p>
+
+    <!-- Navigation -->
+<nav>
+    <a href="#menu">Menu</a> 
+    <a href="#hours">Hours</a>
+    <a href="#reserve">Reserve</a> 
+    <a href="#contact">Contact</a>
+</nav>
+
+    <h1>Our Menu</h1>
+    <p>FRESH INGREDIENTS. CRAFTED WITH. LOVE LAGOS ISLAND</p>
+    
+</header>
+
+
+<main>
+
+    <!-- Menu Section -->
+    <section id="menu">
+         <h2>What We Serve</h2>
+
+        <!-- Starters -->
+        <section>
+            <h3 class="Starters-title">Starters</h3>
+
+            <table class="menu table">
+                <tr>
+                    <td>
+       <p class="item-name">Bruschetta al Pomodoro</p>
+                    <p class="item-desc">Toasted Italian bread topped with fresh tomatoes, garlic, basil and olive oil.</td>
+                </td>
+                <td class="items-price">N4,500</td
+                </tr>
+                <tr>
+                    <td>
+                      <p class="item-name" Burrata e Prosciutto</p>
+                 <p class="item-desc">Creamy burrata cheese served with Italian prosciutto and fresh seasonal greens.</td>
+                   </td>
+                   <td class="items-price">N7,200</td>
+                </tr>
+                <tr>
+                    <td>
+                    <p class="item-name" Zuppa di Funghi</p>
+                    <p class="item-desc">A rich and creamy Italian mushroom soup prepared with fresh herbs.</td>
+                    </td class="items-price">N5,800</td>
+            </table>
+        </section>
+
+        <!-- Main Courses -->
+        <section>
+            <h3>Main Courses</h3>
+
+            <ul>
+                <li>
+                    <h4>Spaghetti alla Carbonara</h4>
+                    <p>Classic Italian spaghetti with creamy egg sauce, cheese and crispy bacon.</p>
+                    <p>N11,500</p>
+                </li>
+
+                <li>
+                    <h4>Risotto ai Frutti di Mare</h4>
+                    <p>Creamy Italian rice cooked with fresh seafood and aromatic herbs.</p>
+                    <p>N16,000</p>
+                </li>
+
+                <li>
+                    <h4>Pollo alla Parmigiana</h4>
+                    <p>Breaded chicken breast topped with tomato sauce and melted parmesan cheese.</p>
+                    <p>N14,500</p>
+                </li>
+
+                <li>
+                    <h4>Bistecca Fiorentina</h4>
+                    <p>Traditional Italian grilled steak seasoned with herbs and olive oil.</p>
+                    <p>N26,000</p>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Desserts -->
+        <section>
+            <h3>Desserts</h3>
+
+            <ul>
+                <li>
+                    <h4>Tiramisu</h4>
+                    <p>Classic Italian dessert made with coffee-soaked biscuits, mascarpone cream and cocoa.</p>
+                    <p>N6,000</p>
+                </li>
+
+                <li>
+                    <h4>Panna Cotta</h4>
+                    <p>Smooth Italian cream pudding served with fresh strawberry sauce.</p>
+                    <p>N5,500</p>
+                </li>
+
+                <li>
+                    <h4>Chocolate Lava Cake</h4>
+                    <p>Warm chocolate cake with a rich melted chocolate centre.</p>
+                    <p>N7,000</p>
+                </li>
+            </ul>
+        </section>
+
+    </section>
+
+    <!-- Opening Hours -->
+    <section id="hours">
+        <h2>Opening Hours</h2>
+
+        <table border="1" cellpadding="10">
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Lunch</th>
+                    <th>Dinner</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Monday-Wednesday</td>
+                    <td>12:00 - 14:30</td>
+                    <td>1:00 - 22:00</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday-Friday</td>
+                    <td>12:00 - 15:00</td>
+                    <td>18:00 - 23:00</td> 
+                </tr>
+
+                <tr>
+                    <td>Saturday</td>
+                    <td>11:00 - 15:30</td>
+                    <td>17:30 - 23:30</td>
+
+                <tr>
+                    <td>Sunday</td>
+                    <td>11:00 - 4:00</td>
+                    <td class="closed">Closed</td>
+            
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Reservation Form -->
+    <section id="reserve">
+        <h2>Make a Reservation</h2>
+        <p>Book your table with us today!</p>
+
+        <form action="#" method="post">
+
+            <label for="firstname">First Name:</label>
+            <input type="text" id="firstname" name="firstname" placeholder="enter your first name">
+            <br><br>
+
+            <label for="lastname">Last Name:</label>
+            <input type="text" id="lastname" name="lastname" placeholder="enter your last name" required>
+            <br><br>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="enter your email" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+            <br><br>
+
+            <label for="date">Reservation Date:</label>
+            <input type="date" id="date" name="date" required>
+            <br><br>
+
+            <label for="time">Reservation Time:</label>
+            <input type="time" id="time" name="time" required>
+            <br><br>
+
+            <label for="guests">Number of Guests:</label>
+            <select id="guests" name="guests" required>
+                <option value="">Select Guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7">7 Guests</option>
+                <option value="8">8 Guests</option>
+            </select>
+            <br><br>
+
+            <label for="requests">Special Requests:</label>
+            <br>
+            <textarea id="requests" name="requests" rows="5" cols="40" placeholder="Any special requests?"></textarea>
+            <br><br>
+
+            <button type="submit">Reserve My Table</button>
+
+        </form>
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer id="contact">
+    <h2>Contact Us</h2>
+    <p>Address: Lagos Island, Lagos State, Nigeria</p>
+    <p>phone: 07063338949</p>
+    <p>Email: info@bellacucina.com</p>
+    <p>&copy; 2026 Bella Cucina - Fine Italian Dining. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
